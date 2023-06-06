@@ -4,9 +4,9 @@
 
 ## 2. App Frontend
 * User management
-** User signup
-** Login page
-** Forgot/reset password
+* * User signup
+* * Login page
+* * Forgot/reset password
 * Create filter page.
 * Create playlist page.
 
