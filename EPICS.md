@@ -3,7 +3,10 @@
 * Install LAMP.
 
 ## 2. App Frontend
-* Create login page.
+* User management
+** User signup
+** Login page
+** Forgot/reset password
 * Create filter page.
 * Create playlist page.
 
