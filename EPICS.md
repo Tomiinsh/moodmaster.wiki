@@ -15,3 +15,11 @@
 * Create playlist generator.
 * Create integration with Spotify API.
 * Create search criteria filter.
+
+## Documentation:
+* Document the setup instructions and requirements for the development 
+environment.
+* Document the APIs, data structures, and workflows used by the playlist 
+generator.
+* Create user guides or tutorials for using the generator and understanding its 
+features.
