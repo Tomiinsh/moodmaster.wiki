@@ -1,6 +1,11 @@
 ## 1. Environment
 * Create AWS instance
 * Install LAMP.
+* Write Unit tests
+* Create CI/CD pipelines for:
+* * Testing
+* * Packaging/imaging
+* * Deployment
 
 ## 2. App Frontend
 * User management
