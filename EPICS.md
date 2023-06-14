@@ -16,7 +16,7 @@
 * Create integration with Spotify API.
 * Create search criteria filter.
 
-## Documentation:
+## 4. Documentation
 * Document the setup instructions and requirements for the development 
 environment.
 * Document the APIs, data structures, and workflows used by the playlist 
