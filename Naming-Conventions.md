@@ -18,8 +18,8 @@ Our branch naming convention is as follows:
 "Company project - #Jira ticket ID - task type"
 
 Examples:
-* MM-#UI-15-BugFix
-* MM-#EG-12-Feature
-* BM-#IN-5-HotFix
+* MM-#UI-015-BugFix
+* MM-#EG-012-Feature
+* BM-#IN-005-HotFix
 * BM-#CS-129-BugFix
 
