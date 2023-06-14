@@ -14,6 +14,7 @@
 ## Branch naming
 
 Our branch naming convention is as follows:
+
 "Company project - #Jira ticket ID - task type"
 
 Examples:
