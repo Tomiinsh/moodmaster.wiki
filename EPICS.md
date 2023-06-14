@@ -9,6 +9,7 @@
 * Forgot/reset password
 * Create filter page.
 * Create playlist page.
+* Create music player.
 
 ## 3. App Backend
 * Create playlist generator.
